@@ -1,4 +1,4 @@
-# Documentação de Implementação — Sistema de Controle de Inventário P2P
+# Documentação de Implementação — Sistema de Controle de Inventário
 
 **Disciplina:** Software Concorrente e Distribuído — UFG/INF 2026.1  
 **Professor:** Fábio Moreira Costa  

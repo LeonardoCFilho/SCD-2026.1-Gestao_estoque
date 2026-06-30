@@ -1,4 +1,4 @@
-# Documentação de Arquitetura — Sistema de Controle de Inventário P2P
+# Documentação de Arquitetura — Sistema de Controle de Inventário
 
 **Disciplina:** Software Concorrente e Distribuído — UFG/INF 2026.1  
 **Professor:** Fábio Moreira Costa  
@@ -6,7 +6,7 @@
 
 ## 1. Visão geral
 
-O sistema é um **marketplace P2P** onde vendedores listam produtos com quantidade própria e compradores podem adquiri-los de duas formas: escolhendo um vendedor específico (interação síncrona REST) ou utilizando o sistema de **compra inteligente** (watchlist de preço e ofertas relâmpago, via pub-sub assíncrono com RabbitMQ). Um admin supervisiona o sistema via CLI privilegiado.
+O sistema é um **marketplace** onde vendedores listam produtos com quantidade própria e compradores podem adquiri-los de duas formas: escolhendo um vendedor específico (interação síncrona REST) ou utilizando o sistema de **compra inteligente** (watchlist de preço e ofertas relâmpago, via pub-sub assíncrono com RabbitMQ). Um admin supervisiona o sistema via CLI privilegiado.
 
 ### Princípio central de dados
 

@@ -1,7 +1,7 @@
 @startuml visão geral
 !include https://raw.githubusercontent.com/plantuml-stdlib/C4-PlantUML/master/C4_Container.puml
 
-title Sistema de Controle de Inventário P2P
+title Sistema de Controle de Inventário
 
 Person(comprador, "Comprador", "Compra produtos via CLI")
 Person(vendedor, "Vendedor", "Lista e gerencia produtos via CLI")

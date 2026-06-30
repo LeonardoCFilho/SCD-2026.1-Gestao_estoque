@@ -1,4 +1,4 @@
-# SCD Inventário — Sistema de Controle de Inventário P2P
+# SCD Inventário — Sistema de Controle de Inventário
 
 **Disciplina:** Software Concorrente e Distribuído — UFG/INF 2026.1
 **Professor:** Fábio Moreira Costa
@@ -10,7 +10,7 @@
 
 ## 1. Como funciona
 
-O sistema é um **marketplace P2P** onde vendedores listam produtos com quantidade própria e compradores podem adquiri-los de duas formas:
+O sistema é um **marketplace** onde vendedores listam produtos com quantidade própria e compradores podem adquiri-los de duas formas:
 
 - **Compra direta** — escolhendo um vendedor específico, via REST síncrono.
 - **Compra inteligente** — watchlist de preço e ofertas relâmpago, via
